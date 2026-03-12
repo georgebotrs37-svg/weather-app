@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Weather State</title>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <i class="bx bx-left-arrow-alt" id="backIcon"></i>
+      <span>Weather State</span>
+    </header>
+
+    <section class="input-part">
+      <p class="info-txt"></p>
+      <div class="content">
+        <input type="text" spellcheck="false" placeholder="Enter City Name" required />
+        <div class="separator"></div>
+        <button><i class="bx bx-current-location"></i> Auto-detect</button>
+      </div>
+    </section>
+
+    <section class="weather-part">
+      <img src="" alt="Weather Icon" />
+      <div class="temp">
+        <span class="numb">_</span>
+        <span class="deg">°</span>C
+      </div>
+      <div class="weather">_ _</div>
+      <div class="location">
+        <i class="bx bx-map"></i>
+        <span>_, _</span>
+      </div>
+      <div class="bottom-details">
+        <div class="column feels">
+          <i class="bx bxs-thermometer"></i>
+          <div class="details">
+            <div class="temp">
+              <span class="numb-2">_</span><span class="deg">°</span>C
+            </div>
+            <p>Feels like</p>
+          </div>
+        </div>
+        <div class="column humidity">
+          <i class="bx bxs-droplet-half"></i>
+          <div class="details">
+            <span>_</span>
+            <p>Humidity</p>
+          </div>
+        </div>
+        <div class="column wind">
+          <i class="bx bx-wind"></i>
+          <div class="details">
+            <span>_</span>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+        <div class="column date-time">
+          <i class="bx bx-time"></i>
+          <div class="details">
+            <span>_</span>
+            <p>Date & Time</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="forecast" hidden>
+      <section class="charts" id="chartSection">
+        <canvas id="weatherChart"></canvas>
+      </section>
+      <div class="forecast-details"></div>
+    </section>
+  </div>
+
+  <div class="dark-mode">
+    <span class="dark-mode-btn"><i class="bx bx-moon"></i></span>
+  </div>
+
+  <div class="color-palette">
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+    <span class="theme-color"></span>
+  </div>
+
+  <section class="copyright">
+    <p>Weather State By <a href="https://github.com/georgebotrs37-svg" target="_blank">aashuu</a></p>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
